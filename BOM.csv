@@ -1,0 +1,24 @@
+Line,Subsystem,Component,Part Number / MPN,Description,Qty,Unit Price (CAD),Ext Price (CAD),Mass Each (g),Mass Total (g),Sleep Current (uA),Active Current (mA),Voltage (V),Interface,Supplier,Supplier PN,URL,Status,Notes
+1,Core,MCU dev board,NUCLEO-F446RE (confirm exact board),Dev board for firmware bring-up,1,,,,,,,3.3,,,,,Owned,Different MCU than final board
+2,Core,Final MCU,TBD (L4/U5/G0 family?),Low-power STM32 for flight board,1,,,,,,,3.3,,,,,Undecided,Pick after measuring power budget
+3,Tracking,GPS module,u-blox MAX-M10S,GNSS receiver; must support airborne mode (<1g dynamic model),1,,,,,,,3.3,UART,,,,To buy,Verify works above 18 km
+4,Tracking,GPS antenna,TBD,Ceramic patch or chip antenna,1,,,,,,,,,,,,To buy,
+5,Telemetry,LoRa radio (balloon),RFM95W / SX1276 915 MHz,LoRa transceiver breakout,1,,,,,,,3.3,SPI,,,,To buy,
+6,Telemetry,LoRa radio (ground),RFM95W / SX1276 915 MHz,Ground station receiver,1,,,,,,,3.3,SPI,,,,To buy,
+7,Telemetry,Antenna (balloon),Quarter-wave wire 915 MHz,~8.2 cm wire,1,,,,,,,,,,,,To make,
+8,Telemetry,Antenna (ground),TBD,Ground station antenna + SMA pigtail,1,,,,,,,,,,,,To buy,
+9,Sensors,Barometer,BMP388 / BME280,Pressure + temperature,1,,,,,,,3.3,I2C/SPI,,,,To buy,Primary altitude reference
+10,Sensors,IMU,BMI320,9-axis IMU,1,,,,,,,3.3,I2C/SPI,,,,To buy,
+11,Sensors,Current monitor,INA226,Power measurement breakout,1,,,,,,,3.3,I2C,,,,To buy,
+12,Test equipment,Power profiler,Nordic PPK2,Low-current measurement,1,,,,,,,,USB,,,,Optional,Sizes the whole power system
+13,Power,Energy harvesting IC eval,BQ25504 / BQ25570 EVM,Solar harvester + boost,1,,,,,,,,,,,,To buy,
+14,Power,Solar cell,TBD,Lightest cell that meets power budget,2,,,,,,,,,,,,To buy,Size from measured budget
+15,Power,Supercapacitor,TBD (0.1-1 F class),Test several values,3,,,,,,,,,,,,To buy,Test at -20 C
+16,Power,Backup battery,Energizer Ultimate Lithium AA,Cold-rated primary cell,2,,,,,,,,,,,,Optional,Rated to -40 C
+17,Payload,Camera,ArduCAM Mini 2MP (OV2640),SPI camera module,1,,,,,,,,SPI,,,,To buy,
+18,Payload,IR array,MLX90640,32x24 thermal sensor (prototype ML pipeline),1,,,,,,,3.3,I2C,,,,Optional,Resolution limits real detection
+19,Actuator,Servo,9g micro servo,For vent/ballast experiments,2,,,,,,,,PWM,,,,Hold,Mechanism not chosen yet
+20,Balloon,Envelope,TBD,Balloon + lift gas plan,1,,,,,,,,,,,,Undecided,
+21,Misc,Breadboard,,Prototyping,1,,,,,,,,,,,,To buy,
+22,Misc,Jumper wires,,Assorted,1,,,,,,,,,,,,To buy,
+23,Misc,USB power meter,,Inline USB meter,1,,,,,,,,,,,,Optional,
